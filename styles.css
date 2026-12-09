@@ -193,3 +193,11 @@ html[lang=ko] .founder-card h3{letter-spacing:.45em}
 
 .maista-logo{display:block;width:auto;height:72px;max-width:100%;margin:0 0 26px -6px}
 @media(max-width:760px){.maista-logo{height:56px}}
+
+.project-top.maista b.maista-card-logo{display:block;max-width:none;line-height:0;font-size:0}
+.project-top.maista b.maista-card-logo img{position:static;inset:auto;display:block;width:auto;height:56px;max-width:60vw;margin:0;object-fit:contain;box-shadow:none;border-radius:0;transition:none;transform:none!important}
+@media(max-width:760px){.project-top.maista b.maista-card-logo img{height:44px}}
+
+.project-top.maista b.maista-card-logo{display:flex;align-items:center;gap:12px;font-size:16px}
+.project-top.maista b.maista-card-logo span{font-size:24px;font-weight:800;line-height:1.1;color:#19324e;white-space:nowrap}
+@media(max-width:760px){.project-top.maista b.maista-card-logo span{font-size:19px}}
