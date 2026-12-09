@@ -177,8 +177,8 @@ html[lang=ko] .founder-card h3{letter-spacing:.45em}
 .detail-hero-maista .hero-video{filter:brightness(.75) saturate(.9)}
 .detail-hero-maista::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(7,19,34,.92),rgba(7,19,34,.6) 55%,rgba(7,19,34,.35))}
 .detail-hero-maista .hero-video-toggle{bottom:24px}
-.ai-green{color:#39ff14}
-.light .ai-green{color:#10b600}
+.ai-orange{color:#ff7a00}
+.light .ai-orange{color:#f26a00}
 @media(min-width:761px){.product-split{grid-template-columns:.85fr 1.15fr;gap:60px}.product-image{padding:0;overflow:hidden}.product-image img{display:block;width:157%;max-width:none;max-height:none;height:auto;margin-left:-57%;box-shadow:none;border-radius:0}.product-image figcaption{padding:16px}}
 .product-image{background:#fff}
 #experience{background:#fff}
