@@ -190,3 +190,6 @@ html[lang=ko] .founder-card h3{letter-spacing:.45em}
 .detail-hero-airema{position:relative;overflow:hidden;isolation:isolate;background:url("assets/airema-hero.webp") center/cover no-repeat #0c203c}
 .detail-hero-airema::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(7,19,34,.9),rgba(7,19,34,.55) 45%,rgba(7,19,34,.1) 85%)}
 .detail-hero-airema .wrap>p{max-width:560px}
+
+.maista-logo{display:block;width:auto;height:72px;max-width:100%;margin:0 0 26px -6px}
+@media(max-width:760px){.maista-logo{height:56px}}
